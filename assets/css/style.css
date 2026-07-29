@@ -59,9 +59,7 @@ a:hover{text-decoration:underline}
   letter-spacing:.3px;color:var(--brand-navy);white-space:nowrap;text-align:center;pointer-events:none}
 :root[data-theme="dark"] .site-title{color:#ffffff}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none!important}
-.brand-logo{height:40px;width:auto;display:block;color:var(--brand-navy)}
-.brand-logo .logo-word{fill:currentColor}
-:root[data-theme="dark"] .brand-logo{color:#ffffff}
+.brand-logo{height:44px;width:auto;display:block;border-radius:8px}
 .brand-divider{width:1px;height:24px;background:var(--border-strong)}
 .brand-text{color:var(--text);font-size:14px;font-weight:500;letter-spacing:.2px;white-space:nowrap}
 .brand-text strong{color:var(--brand-navy);font-weight:700}

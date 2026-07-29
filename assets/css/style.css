@@ -1,9 +1,9 @@
 :root{
   --brand-navy:#1b2a41;
   --brand-navy-2:#24384f;
-  --accent:#d9772e;          /* muted Revature orange, used sparingly */
-  --accent-strong:#c4661e;
-  --accent-soft:rgba(217,119,46,.12);
+  --accent:#8a3fc0;          /* Revature logo purple, used sparingly */
+  --accent-strong:#6f2da0;
+  --accent-soft:rgba(138,63,192,.13);
 
   --bg:#f5f6f8;
   --surface:#ffffff;
@@ -18,7 +18,7 @@
   --code-bg:#f4f6f8;
   --shadow:0 1px 2px rgba(16,32,52,.04),0 4px 16px rgba(16,32,52,.06);
   --radius:12px;
-  --header-h:60px;
+  --header-h:72px;
   --sidebar-w:302px;
 }
 :root[data-theme="dark"]{
@@ -33,7 +33,7 @@
   --border:#233242;
   --border-strong:#2c3e50;
   --code-bg:#0f1821;
-  --accent:#e08a44;
+  --accent:#b98ee6;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.35);
 }
 
@@ -59,7 +59,7 @@ a:hover{text-decoration:underline}
   letter-spacing:.3px;color:var(--brand-navy);white-space:nowrap;text-align:center;pointer-events:none}
 :root[data-theme="dark"] .site-title{color:#ffffff}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none!important}
-.brand-logo{height:44px;width:auto;display:block;border-radius:8px}
+.brand-logo{height:58px;width:auto;display:block;border-radius:9px}
 .brand-divider{width:1px;height:24px;background:var(--border-strong)}
 .brand-text{color:var(--text);font-size:14px;font-weight:500;letter-spacing:.2px;white-space:nowrap}
 .brand-text strong{color:var(--brand-navy);font-weight:700}
@@ -165,7 +165,7 @@ a:hover{text-decoration:underline}
 .hero{background:linear-gradient(135deg,var(--brand-navy) 0%,var(--brand-navy-2) 100%);color:#fff;border-radius:18px;
   padding:52px clamp(24px,5vw,56px);margin-bottom:44px;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
-  background:radial-gradient(circle,rgba(217,119,46,.28),transparent 70%)}
+  background:radial-gradient(circle,rgba(150,70,210,.32),transparent 70%)}
 .hero .eyebrow{color:var(--accent)}
 .hero h1{font-size:clamp(30px,4.5vw,46px);margin:6px 0 14px;font-weight:700;letter-spacing:-.8px;line-height:1.1}
 .hero-sub{font-size:17px;max-width:640px;color:#cdd7e2;margin:0 0 30px}

@@ -6,7 +6,7 @@ AI. The course is published as a **Jekyll** website hosted on GitHub Pages.
 
 ## 🌐 Live site
 
-**https://namratarev.github.io/CIT_AI_Academy-/**
+**https://revaturelabs.github.io/FoundationsofResponsible_AIEngineering/**
 
 15 sections · 56 lessons · Revature-branded, with grouped sidebar navigation, breadcrumbs,
 previous/next links, light/dark mode, and rendered tables, code, and Mermaid diagrams.
@@ -51,7 +51,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Then open the local URL Jekyll prints (typically http://localhost:4000/CIT_AI_Academy-/).
+Then open the local URL Jekyll prints (typically http://localhost:4000/FoundationsofResponsible_AIEngineering/).
 
 ## Deployment (one-time setup)
 

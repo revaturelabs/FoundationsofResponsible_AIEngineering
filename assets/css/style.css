@@ -9,7 +9,7 @@
   --surface:#ffffff;
   --surface-2:#fafbfc;
   --sidebar-bg:#ffffff;
-  --header-bg:#fcecdd;        /* very light shade of the Revature orange */
+  --header-bg:#f3edfc;        /* very light purple to match the logo */
   --text:#1f2a37;
   --text-strong:#12202f;
   --muted:#64748b;
@@ -53,7 +53,7 @@ a:hover{text-decoration:underline}
 
 /* Header */
 .site-header{position:sticky;top:0;z-index:100;height:var(--header-h);display:flex;align-items:center;gap:14px;
-  padding:0 20px;background:var(--header-bg);border-bottom:1px solid rgba(217,119,46,.22)}
+  padding:0 20px;background:var(--header-bg);border-bottom:1px solid rgba(124,77,190,.22)}
 :root[data-theme="dark"] .site-header{border-bottom:1px solid var(--border)}
 .site-title{position:absolute;left:50%;transform:translateX(-50%);font-weight:700;font-size:25px;
   letter-spacing:.3px;color:var(--brand-navy);white-space:nowrap;text-align:center;pointer-events:none}

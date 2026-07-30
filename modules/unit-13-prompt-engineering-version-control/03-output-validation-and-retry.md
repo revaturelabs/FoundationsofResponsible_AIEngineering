@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Output Validation and Retry"
-section: "Prompt Engineering + Version Control"
-section_order: 13
-order: 3
-nav_order: "1303"
-permalink: /prompt-engineering-version-control/output-validation-and-retry/
-covers: "Output validation — checking the AI's response meets the required format · Retry logic — what to do when validation fails"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

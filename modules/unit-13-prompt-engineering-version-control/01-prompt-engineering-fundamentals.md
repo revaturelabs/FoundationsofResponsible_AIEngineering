@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Prompt Engineering Fundamentals"
-section: "Prompt Engineering + Version Control"
-section_order: 13
-order: 1
-nav_order: "1301"
-permalink: /prompt-engineering-version-control/prompt-engineering-fundamentals/
-covers: "System prompt vs user prompt · Role assignment · Few-shot examples · Chain-of-thought prompting · Constraints · Output format control"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

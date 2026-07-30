@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Ethical Principles"
-section: "AI Ethics, Safety and Governance"
-section_order: 5
-order: 2
-nav_order: "0502"
-permalink: /ai-ethics-safety-and-governance/ethical-principles/
-covers: "The four pillars — fairness, transparency, accountability, harm prevention"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

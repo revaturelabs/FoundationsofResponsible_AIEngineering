@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Probability Foundations"
-section: "Probability, Statistics and AI Confidence"
-section_order: 7
-order: 1
-nav_order: "0701"
-permalink: /probability-statistics-and-ai-confidence/probability-foundations/
-covers: "Probability basics — likelihood, events, outcomes · Conditional probability — P(A given B) · Bayes' theorem intuition — updating belief with new evidence"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

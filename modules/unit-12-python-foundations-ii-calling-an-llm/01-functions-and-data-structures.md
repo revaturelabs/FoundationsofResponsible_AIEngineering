@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Functions and Data Structures"
-section: "Python Foundations II + Calling an LLM"
-section_order: 12
-order: 1
-nav_order: "1201"
-permalink: /python-foundations-ii-calling-an-llm/functions-and-data-structures/
-covers: "Functions — named, reusable blocks of logic · Parameters and return values · One function = one job · Lists · Dictionaries"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

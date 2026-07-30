@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Working with Files"
-section: "Python Foundations II + Calling an LLM"
-section_order: 12
-order: 2
-nav_order: "1202"
-permalink: /python-foundations-ii-calling-an-llm/working-with-files/
-covers: "Reading from a file · Writing to a file · try / except — handling errors gracefully"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Similarity and Meaning"
-section: "Numbers, Vectors and Meaning"
-section_order: 6
-order: 3
-nav_order: "0603"
-permalink: /numbers-vectors-and-meaning/similarity-and-meaning/
-covers: "Dot product as similarity · Embeddings · Why \"king − man + woman ≈ queen\" works · Cosine similarity"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

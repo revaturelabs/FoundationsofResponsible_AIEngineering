@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "Core Python Concepts"
-section: "Python Foundations I"
-section_order: 11
-order: 2
-nav_order: "1102"
-permalink: /python-foundations-i/core-python-concepts/
-covers: "Variables — naming and storing values · Data types — string, integer, float, boolean · If / else — writing decision logic in code · For loops — repeating an action across a list"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

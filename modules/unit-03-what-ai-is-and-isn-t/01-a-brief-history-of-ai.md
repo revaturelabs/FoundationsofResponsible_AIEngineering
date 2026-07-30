@@ -1,14 +1,3 @@
----
-layout: lesson
-title: "A Brief History of AI"
-section: "What AI Is — and Isn't"
-section_order: 3
-order: 1
-nav_order: "0301"
-permalink: /what-ai-is-and-isnt/a-brief-history-of-ai/
-covers: "History of AI — symbolic AI to machine learning to deep learning · The rise of large language models (LLMs) · The move to AI agents"
----
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

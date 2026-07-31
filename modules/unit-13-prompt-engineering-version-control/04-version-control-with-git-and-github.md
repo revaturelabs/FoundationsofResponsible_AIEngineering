@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Version Control with Git and GitHub"
+section: "Prompt Engineering + Version Control"
+section_order: 13
+order: 4
+nav_order: "1304"
+permalink: /prompt-engineering-version-control/version-control-with-git-and-github/
+covers: "Why version control matters · Git fundamentals · GitHub workflow · Folder structure and README · .gitignore · Commit discipline"
+---
+
 # Version Control with Git and GitHub
 
 ## 1. Learning Objectives

@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Scalars, Vectors and Matrices"
+section: "Numbers, Vectors and Meaning"
+section_order: 6
+order: 2
+nav_order: "0602"
+permalink: /numbers-vectors-and-meaning/scalars-vectors-and-matrices/
+covers: "Scalars · Vectors · Matrices · A vector as a point in space — music taste described as three numbers"
+---
+
 # Scalars, Vectors and Matrices
 
 ## 1. Learning Objectives

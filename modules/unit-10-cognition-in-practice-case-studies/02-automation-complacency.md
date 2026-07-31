@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Automation Complacency"
+section: "Cognition in Practice — Case Studies"
+section_order: 10
+order: 2
+nav_order: "1002"
+permalink: /cognition-in-practice-case-studies/automation-complacency/
+covers: "Automation complacency — how high accuracy makes humans less vigilant"
+---
+
 # Automation Complacency
 
 ## 1. Learning Objectives

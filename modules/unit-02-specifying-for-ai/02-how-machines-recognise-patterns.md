@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "How Machines Recognise Patterns"
+section: "Specifying for AI"
+section_order: 2
+order: 2
+nav_order: "0202"
+permalink: /specifying-for-ai/how-machines-recognise-patterns/
+covers: "Pattern recognition — how machines find rules in repeated data"
+---
+
 # How Machines Recognise Patterns
 
 ## 1. Learning Objectives

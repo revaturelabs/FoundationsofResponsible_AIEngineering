@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Problem-Solving Foundations"
+section: "How Machines Think"
+section_order: 1
+order: 2
+nav_order: "0102"
+permalink: /how-machines-think/problem-solving-foundations/
+covers: "Decomposition — breaking a big problem into smaller solvable parts · Abstraction — hiding complexity at the right level"
+---
+
 # Problem-Solving Foundations
 
 ## 1. Learning Objectives

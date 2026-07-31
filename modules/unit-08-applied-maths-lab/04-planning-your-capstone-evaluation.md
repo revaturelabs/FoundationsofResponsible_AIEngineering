@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Planning Your Capstone Evaluation"
+section: "Applied Maths Lab"
+section_order: 8
+order: 4
+nav_order: "0804"
+permalink: /applied-maths-lab/planning-your-capstone-evaluation/
+covers: "Designing a domain evaluation plan — metric, test set size, pass/fail threshold"
+---
+
 # Planning Your Capstone Evaluation
 
 ## 1. Learning Objectives

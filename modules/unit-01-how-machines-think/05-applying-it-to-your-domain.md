@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Applying It to Your Domain"
+section: "How Machines Think"
+section_order: 1
+order: 5
+nav_order: "0105"
+permalink: /how-machines-think/applying-it-to-your-domain/
+covers: "Choosing your domain — writing a 3-sentence problem statement"
+---
+
 # Applying It to Your Domain
 
 ## 1. Learning Objectives

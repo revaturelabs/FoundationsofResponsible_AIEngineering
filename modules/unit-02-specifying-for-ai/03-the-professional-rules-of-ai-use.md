@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "The Professional Rules of AI Use"
+section: "Specifying for AI"
+section_order: 2
+order: 3
+nav_order: "0203"
+permalink: /specifying-for-ai/the-professional-rules-of-ai-use/
+covers: "The 70/30 rule — AI implements, you specify and verify · When NOT to use AI — privacy, precision, legal accountability"
+---
+
 # The Professional Rules of AI Use
 
 ## 1. Learning Objectives

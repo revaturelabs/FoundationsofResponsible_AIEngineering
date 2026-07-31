@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "Evaluating AI Output"
+section: "What AI Is — and Isn't"
+section_order: 3
+order: 4
+nav_order: "0304"
+permalink: /what-ai-is-and-isnt/evaluating-ai-output/
+covers: "How to evaluate AI output across five task types — creative, factual, logical, ethical, coding"
+---
+
 # Evaluating AI Output
 
 ## 1. Learning Objectives

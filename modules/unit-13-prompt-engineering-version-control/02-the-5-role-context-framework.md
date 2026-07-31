@@ -1,3 +1,14 @@
+---
+layout: lesson
+title: "The 5-Role Context Framework"
+section: "Prompt Engineering + Version Control"
+section_order: 13
+order: 2
+nav_order: "1302"
+permalink: /prompt-engineering-version-control/the-5-role-context-framework/
+covers: "The 5-role context framework — Authority, Exemplar, Constraint, Rubric, Metadata"
+---
+
 # The 5-Role Context Framework
 
 ## 1. Learning Objectives

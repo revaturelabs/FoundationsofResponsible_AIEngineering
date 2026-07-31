@@ -9,8 +9,6 @@ permalink: /human-judgment-and-ai-oversight/how-humans-think/
 covers: "System 1 thinking — fast, instinctive, automatic · System 2 thinking — slow, deliberate, effortful"
 ---
 
-# How Humans Think
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

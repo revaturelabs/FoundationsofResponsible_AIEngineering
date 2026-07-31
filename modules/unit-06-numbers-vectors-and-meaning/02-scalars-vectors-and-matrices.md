@@ -9,8 +9,6 @@ permalink: /numbers-vectors-and-meaning/scalars-vectors-and-matrices/
 covers: "Scalars · Vectors · Matrices · A vector as a point in space — music taste described as three numbers"
 ---
 
-# Scalars, Vectors and Matrices
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

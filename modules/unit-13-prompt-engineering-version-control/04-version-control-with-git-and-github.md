@@ -9,8 +9,6 @@ permalink: /prompt-engineering-version-control/version-control-with-git-and-gith
 covers: "Why version control matters · Git fundamentals · GitHub workflow · Folder structure and README · .gitignore · Commit discipline"
 ---
 
-# Version Control with Git and GitHub
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

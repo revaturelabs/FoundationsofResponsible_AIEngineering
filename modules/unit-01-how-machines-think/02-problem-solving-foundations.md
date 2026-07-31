@@ -9,8 +9,6 @@ permalink: /how-machines-think/problem-solving-foundations/
 covers: "Decomposition — breaking a big problem into smaller solvable parts · Abstraction — hiding complexity at the right level"
 ---
 
-# Problem-Solving Foundations
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

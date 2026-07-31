@@ -9,8 +9,6 @@ permalink: /ai-ethics-safety-and-governance/safety-practices/
 covers: "Red-teaming — systematically testing your own system for failure before deployment · Prompt injection — how attackers manipulate AI through crafted inputs"
 ---
 
-# Safety Practices
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

@@ -9,8 +9,6 @@ permalink: /python-foundations-ii-calling-an-llm/working-with-files/
 covers: "Reading from a file · Writing to a file · try / except — handling errors gracefully"
 ---
 
-# Working with Files
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

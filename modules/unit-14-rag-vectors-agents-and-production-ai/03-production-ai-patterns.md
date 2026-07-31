@@ -9,8 +9,6 @@ permalink: /rag-vectors-agents-and-production-ai/production-ai-patterns/
 covers: "Production AI patterns — cost, latency, and reliability trade-offs · Writing an architectural decision"
 ---
 
-# Production AI Patterns
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

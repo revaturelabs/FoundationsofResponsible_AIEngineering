@@ -9,8 +9,6 @@ permalink: /what-ai-is-and-isnt/evaluating-ai-output/
 covers: "How to evaluate AI output across five task types — creative, factual, logical, ethical, coding"
 ---
 
-# Evaluating AI Output
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

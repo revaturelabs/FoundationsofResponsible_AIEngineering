@@ -9,8 +9,6 @@ permalink: /probability-statistics-and-ai-confidence/measuring-ai-performance/
 covers: "Mean, median, mode — measuring consistency across AI runs · Accuracy · Precision · Recall · Confusion matrix · Interpreting AI output variation"
 ---
 
-# Measuring AI Performance
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

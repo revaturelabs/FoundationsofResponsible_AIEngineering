@@ -9,8 +9,6 @@ permalink: /applied-maths-lab/model-calibration/
 covers: "Calibration — does the model's stated confidence match its actual accuracy?"
 ---
 
-# Model Calibration
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

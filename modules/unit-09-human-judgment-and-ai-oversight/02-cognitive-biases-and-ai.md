@@ -9,8 +9,6 @@ permalink: /human-judgment-and-ai-oversight/cognitive-biases-and-ai/
 covers: "Confirmation bias · Anchoring bias · Automation bias · How human biases get encoded into AI training data"
 ---
 
-# Cognitive Biases and AI
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

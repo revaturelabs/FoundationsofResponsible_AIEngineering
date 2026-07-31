@@ -9,8 +9,6 @@ permalink: /prompt-engineering-version-control/the-5-role-context-framework/
 covers: "The 5-role context framework — Authority, Exemplar, Constraint, Rubric, Metadata"
 ---
 
-# The 5-Role Context Framework
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

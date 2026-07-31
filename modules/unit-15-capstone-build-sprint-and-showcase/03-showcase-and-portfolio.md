@@ -9,8 +9,6 @@ permalink: /capstone-build-sprint-and-showcase/showcase-and-portfolio/
 covers: "Presenting: Problem → Spec → Live Demo → Eval Results → Judgment Framework → Cost → 3 Learnings · Submitting the GitHub portfolio — notebooks, specs, eval harness, AI Decision Journal, reflection"
 ---
 
-# Showcase and Portfolio
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

@@ -9,8 +9,6 @@ permalink: /cognition-in-practice-case-studies/designing-human-oversight/
 covers: "Designing human-in-the-loop checkpoints — when to require sign-off vs allow autonomous action · Identifying which components in your system need a mandatory human checkpoint"
 ---
 
-# Designing Human Oversight
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

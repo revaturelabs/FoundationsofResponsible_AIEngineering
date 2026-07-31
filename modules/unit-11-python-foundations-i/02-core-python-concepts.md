@@ -9,8 +9,6 @@ permalink: /python-foundations-i/core-python-concepts/
 covers: "Variables — naming and storing values · Data types — string, integer, float, boolean · If / else — writing decision logic in code · For loops — repeating an action across a list"
 ---
 
-# Core Python Concepts
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

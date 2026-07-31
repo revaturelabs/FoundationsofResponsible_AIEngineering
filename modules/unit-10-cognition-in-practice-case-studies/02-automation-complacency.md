@@ -9,8 +9,6 @@ permalink: /cognition-in-practice-case-studies/automation-complacency/
 covers: "Automation complacency — how high accuracy makes humans less vigilant"
 ---
 
-# Automation Complacency
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

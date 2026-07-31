@@ -9,8 +9,6 @@ permalink: /what-ai-is-and-isnt/how-llms-work/
 covers: "How LLMs work — tokens, training, and inference · What parameters are and why they matter · Temperature and sampling — why the same question gives different answers"
 ---
 
-# How LLMs Work
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

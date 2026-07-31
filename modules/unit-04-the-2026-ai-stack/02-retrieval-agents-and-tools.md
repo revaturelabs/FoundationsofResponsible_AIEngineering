@@ -9,8 +9,6 @@ permalink: /the-2026-ai-stack/retrieval-agents-and-tools/
 covers: "Retrieval-Augmented Generation (RAG) — giving AI access to external knowledge at query time · Agents — LLM plus memory, tools, and a planning loop (conceptual introduction) · Tool use — AI calling search, calculator, and code runner"
 ---
 
-# Retrieval, Agents and Tools
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

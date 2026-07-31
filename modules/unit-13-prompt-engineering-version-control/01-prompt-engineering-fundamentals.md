@@ -9,8 +9,6 @@ permalink: /prompt-engineering-version-control/prompt-engineering-fundamentals/
 covers: "System prompt vs user prompt · Role assignment · Few-shot examples · Chain-of-thought prompting · Constraints · Output format control"
 ---
 
-# Prompt Engineering Fundamentals
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

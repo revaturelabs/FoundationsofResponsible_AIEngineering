@@ -9,8 +9,6 @@ permalink: /specifying-for-ai/what-makes-a-good-specification/
 covers: "What makes a good specification — testable, bounded, observable, actionable · Bad spec vs good spec — 'make it better' vs 'rewrite at Grade 8 level, max 80 words' · How to identify the inputs, expected outputs, and failure conditions of a task"
 ---
 
-# What Makes a Good Specification
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

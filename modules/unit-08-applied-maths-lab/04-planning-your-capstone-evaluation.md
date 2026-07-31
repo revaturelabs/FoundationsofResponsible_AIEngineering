@@ -9,8 +9,6 @@ permalink: /applied-maths-lab/planning-your-capstone-evaluation/
 covers: "Designing a domain evaluation plan — metric, test set size, pass/fail threshold"
 ---
 
-# Planning Your Capstone Evaluation
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

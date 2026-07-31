@@ -9,8 +9,6 @@ permalink: /numbers-vectors-and-meaning/similarity-and-meaning/
 covers: "Dot product as similarity · Embeddings · Why \"king − man + woman ≈ queen\" works · Cosine similarity"
 ---
 
-# Similarity and Meaning
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

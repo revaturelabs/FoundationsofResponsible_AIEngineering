@@ -9,8 +9,6 @@ permalink: /ai-ethics-safety-and-governance/governance-frameworks/
 covers: "EU AI Act — risk tiers · EU AI Act — obligations for high-risk systems · EU AI Act — prohibited uses · NIST AI Risk Management Framework · White House Executive Order on AI (2023) · India AI governance — MEITY advisory guidelines · Knowing which governance framework applies to your system"
 ---
 
-# Governance Frameworks
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

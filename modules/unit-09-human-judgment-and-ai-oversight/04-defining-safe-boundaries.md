@@ -9,8 +9,6 @@ permalink: /human-judgment-and-ai-oversight/defining-safe-boundaries/
 covers: "Acceptable error — defining the failure threshold tolerable for a use case · High-stakes domains where AI must not have the final word — medical, legal, safety"
 ---
 
-# Defining Safe Boundaries
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

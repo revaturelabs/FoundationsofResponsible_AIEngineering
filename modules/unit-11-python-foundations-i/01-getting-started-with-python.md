@@ -9,8 +9,6 @@ permalink: /python-foundations-i/getting-started-with-python/
 covers: "Python's role — the orchestration layer connecting your specification to an AI system · Setting up Google Colab — no installation, runs in the browser"
 ---
 
-# Getting Started with Python
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

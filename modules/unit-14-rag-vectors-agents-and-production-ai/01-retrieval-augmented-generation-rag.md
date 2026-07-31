@@ -9,8 +9,6 @@ permalink: /rag-vectors-agents-and-production-ai/retrieval-augmented-generation-
 covers: "Vector databases · The RAG retrieval pipeline · Why RAG reduces hallucination · When to use RAG"
 ---
 
-# Retrieval-Augmented Generation (RAG)
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

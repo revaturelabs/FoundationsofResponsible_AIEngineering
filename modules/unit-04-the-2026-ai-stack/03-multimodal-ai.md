@@ -9,8 +9,6 @@ permalink: /the-2026-ai-stack/multimodal-ai/
 covers: "Multimodal AI — working with text, image, audio, and video in one system"
 ---
 
-# Multimodal AI
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

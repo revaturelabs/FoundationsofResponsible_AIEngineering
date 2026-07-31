@@ -9,8 +9,6 @@ permalink: /how-machines-think/understanding-computation/
 covers: "What is computation · Deterministic systems · Probabilistic systems · Why AI gives different answers to the same question"
 ---
 
-# Understanding Computation
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

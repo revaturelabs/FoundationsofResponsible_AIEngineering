@@ -9,8 +9,6 @@ permalink: /the-2026-ai-stack/comparing-and-evaluating-ai-tools/
 covers: "How to compare two AI tools — designing a measurable evaluation rubric · Presenting a findings-based recommendation — evidence, not opinion"
 ---
 
-# Comparing and Evaluating AI Tools
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

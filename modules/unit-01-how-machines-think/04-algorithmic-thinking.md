@@ -9,8 +9,6 @@ permalink: /how-machines-think/algorithmic-thinking/
 covers: "Algorithmic thinking — what makes a set of steps an algorithm · Algorithms in everyday life — recipes, GPS routes, sorting queues · The four properties of a good algorithm — finite, definite, input, output"
 ---
 
-# Algorithmic Thinking
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

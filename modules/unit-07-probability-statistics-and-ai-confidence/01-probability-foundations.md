@@ -9,8 +9,6 @@ permalink: /probability-statistics-and-ai-confidence/probability-foundations/
 covers: "Probability basics — likelihood, events, outcomes · Conditional probability — P(A given B) · Bayes' theorem intuition — updating belief with new evidence"
 ---
 
-# Probability Foundations
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

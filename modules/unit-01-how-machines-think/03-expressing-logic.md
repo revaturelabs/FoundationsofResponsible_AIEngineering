@@ -9,8 +9,6 @@ permalink: /how-machines-think/expressing-logic/
 covers: "Pseudocode — writing logic in plain English before writing code · Flowcharts — visualising logic with standard shapes and arrows"
 ---
 
-# Expressing Logic
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

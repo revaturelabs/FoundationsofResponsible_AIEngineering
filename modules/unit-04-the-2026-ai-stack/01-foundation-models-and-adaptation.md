@@ -9,8 +9,6 @@ permalink: /the-2026-ai-stack/foundation-models-and-adaptation/
 covers: "Foundation models — trained once at scale, usable for many tasks · Fine-tuning — adapting a foundation model on domain-specific data"
 ---
 
-# Foundation Models and Adaptation
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

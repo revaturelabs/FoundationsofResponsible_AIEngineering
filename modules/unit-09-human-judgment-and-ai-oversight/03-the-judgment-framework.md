@@ -9,8 +9,6 @@ permalink: /human-judgment-and-ai-oversight/the-judgment-framework/
 covers: "Q1 — What is the cost of this being wrong? · Q2 — Can I verify this without the AI? · Q3 — Who is accountable if this fails?"
 ---
 
-# The Judgment Framework
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

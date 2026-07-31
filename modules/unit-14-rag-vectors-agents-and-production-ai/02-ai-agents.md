@@ -9,8 +9,6 @@ permalink: /rag-vectors-agents-and-production-ai/ai-agents/
 covers: "Agent anatomy · The ReAct pattern · Agent vs simpler flow · When NOT to use agents"
 ---
 
-# AI Agents
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

@@ -9,8 +9,6 @@ permalink: /ai-ethics-safety-and-governance/ethical-principles/
 covers: "The four pillars — fairness, transparency, accountability, harm prevention"
 ---
 
-# Ethical Principles
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

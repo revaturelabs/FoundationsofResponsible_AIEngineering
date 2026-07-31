@@ -9,8 +9,6 @@ permalink: /cognition-in-practice-case-studies/case-studies/
 covers: "Case study — AI in college admissions · Case study — automated medical triage · Case study — AI loan approval at scale"
 ---
 
-# Case Studies
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

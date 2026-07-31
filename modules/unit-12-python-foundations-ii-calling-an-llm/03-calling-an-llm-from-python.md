@@ -9,8 +9,6 @@ permalink: /python-foundations-ii-calling-an-llm/calling-an-llm-from-python/
 covers: "What an API is · The Anthropic API · Making the first API call · Parsing the JSON response · Handling API errors · Every API call is a design decision"
 ---
 
-# Calling an LLM from Python
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

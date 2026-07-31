@@ -9,8 +9,6 @@ permalink: /applied-maths-lab/evaluation-metrics-in-depth/
 covers: "Precision vs recall trade-off — when does recall matter more than precision? · F1 score — balancing precision and recall into one metric · Computing accuracy, precision, recall, and F1 by hand from a confusion matrix"
 ---
 
-# Evaluation Metrics in Depth
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

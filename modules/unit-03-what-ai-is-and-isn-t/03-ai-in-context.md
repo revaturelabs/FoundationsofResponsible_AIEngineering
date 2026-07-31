@@ -9,8 +9,6 @@ permalink: /what-ai-is-and-isnt/ai-in-context/
 covers: "AI in India today — healthcare, agriculture, vernacular translation · The jagged frontier — tasks AI is superhuman at vs tasks where it is unreliable · Hallucination — what it is and why it happens"
 ---
 
-# AI in Context
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

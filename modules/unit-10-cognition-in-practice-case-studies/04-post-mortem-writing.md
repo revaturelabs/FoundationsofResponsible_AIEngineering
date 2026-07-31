@@ -9,8 +9,6 @@ permalink: /cognition-in-practice-case-studies/post-mortem-writing/
 covers: "Writing a post-mortem — what failed, why, who was accountable, what governance would have prevented it"
 ---
 
-# Post-Mortem Writing
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

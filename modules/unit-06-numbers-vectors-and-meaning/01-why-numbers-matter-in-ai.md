@@ -9,8 +9,6 @@ permalink: /numbers-vectors-and-meaning/why-numbers-matter-in-ai/
 covers: "Why every AI system is built on numbers"
 ---
 
-# Why Numbers Matter in AI
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

@@ -9,8 +9,6 @@ permalink: /probability-statistics-and-ai-confidence/how-llms-use-probability/
 covers: "Why LLMs output a probability distribution, not a single fixed answer · Temperature — low picks the most likely token, high introduces variation"
 ---
 
-# How LLMs Use Probability
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

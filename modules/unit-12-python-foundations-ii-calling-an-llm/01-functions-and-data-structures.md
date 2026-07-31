@@ -9,8 +9,6 @@ permalink: /python-foundations-ii-calling-an-llm/functions-and-data-structures/
 covers: "Functions — named, reusable blocks of logic · Parameters and return values · One function = one job · Lists · Dictionaries"
 ---
 
-# Functions and Data Structures
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

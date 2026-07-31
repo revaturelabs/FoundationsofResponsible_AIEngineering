@@ -9,8 +9,6 @@ permalink: /applied-maths-lab/embeddings-in-practice/
 covers: "Embedding explorer — comparing domain-specific word clusters in 2D · Similarity scoring — computing cosine similarity between sentence pairs"
 ---
 
-# Embeddings in Practice
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

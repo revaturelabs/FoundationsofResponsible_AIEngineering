@@ -9,8 +9,6 @@ permalink: /python-foundations-i/professional-coding-discipline/
 covers: "Spec-first discipline — writing the plain-English specification before writing or prompting code · The golden rule — never run code you cannot explain line by line · Edge cases — testing what happens at the boundary of expected input"
 ---
 
-# Professional Coding Discipline
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

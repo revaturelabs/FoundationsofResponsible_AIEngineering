@@ -9,8 +9,6 @@ permalink: /specifying-for-ai/how-machines-recognise-patterns/
 covers: "Pattern recognition — how machines find rules in repeated data"
 ---
 
-# How Machines Recognise Patterns
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

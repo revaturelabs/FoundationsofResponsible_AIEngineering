@@ -9,8 +9,6 @@ permalink: /numbers-vectors-and-meaning/hands-on-exploration/
 covers: "Using the TensorFlow Embedding Projector to explore word clusters"
 ---
 
-# Hands-on Exploration
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:

@@ -9,8 +9,6 @@ permalink: /prompt-engineering-version-control/output-validation-and-retry/
 covers: "Output validation — checking the AI's response meets the required format · Retry logic — what to do when validation fails"
 ---
 
-# Output Validation and Retry
-
 ## 1. Learning Objectives
 
 By the end of this topic, you will be able to:
